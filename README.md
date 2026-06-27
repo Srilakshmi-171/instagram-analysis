@@ -39,4 +39,5 @@ Python • Pandas • Matplotlib • Seaborn • WordCloud
 
 ## 👤 About Me
 Data Analyst open for freelance projects
-📬 [LinkedIn]() | [Email](mailto:srilakshmigopavarapu@gmail.com)
+📬 [LinkedIn](
+https:/linkedin.com/in/srilakshmi-gopavarapu-904a032bb) | [Email](mailto:srilakshmigopavarapu@gmail.com)
